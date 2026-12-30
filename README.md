@@ -27,6 +27,10 @@ A **Sherlock cookbook** for username presence checks across public sites. Patter
 
 OSINT practitioners who check username presence across public platforms.
 
+## Installation
+
+See [docs/installation.md](docs/installation.md) for software setup, platform prerequisites, and verification boundaries.
+
 ## Prerequisites
 
 None of the items below are required for the offline pattern; they apply to live-tool passes.
